@@ -1,10 +1,9 @@
 # Hallo, I'm Blake! 👋
 
 ## 🔥 Fun facts
-- I am a third-year Computer Engineering major 💻
-- I have been a Teaching Assistant in Java and Embedded Systems for two years 👨🏻‍🏫
+- I am a Computer Engineering graduate 💻
+- I have been a Computer Science/Engineering Teaching Assistant for over two years 👨🏻‍🏫
 - I have a minor in German 🇩🇪
-- I am graduating December 2026 🎓 
 - I am very lactose tolerant 💪
 
 ## 🌱 I’m currently learning
